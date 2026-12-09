@@ -1,11 +1,11 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
+title: Blog
 nav: true
-nav_order: 1
+nav_order: 2
 pagination:
-  enabled: true
+  enabled: false # enable pagination after adding posts
   collection: posts
   permalink: /page/:num/
   per_page: 5
@@ -99,6 +99,10 @@ pagination:
     </div>
     <hr>
 
+{% endif %}
+
+{% if site.posts.size == 0 %}
+  <p>No posts have been added yet.</p>
 {% endif %}
 
   <ul class="post-list">

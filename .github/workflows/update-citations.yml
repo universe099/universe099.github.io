@@ -1,10 +1,7 @@
 name: Update Google Scholar Citations
 
 on:
-  schedule:
-    - cron: "0 0 * * 1" # Monday
-    - cron: "0 0 * * 3" # Wednesday
-    - cron: "0 0 * * 5" # Friday
+  # Run manually only after adding your own Google Scholar profile and papers.
   workflow_dispatch:
 
 jobs:
